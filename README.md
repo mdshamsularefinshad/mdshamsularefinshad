@@ -4,7 +4,7 @@
 
 ### Hey all, 👋, I'm Arefin.
 
-Full-Stack Developer 🧑‍💻 at [CarlundCarla.de](https://https://carlundcarla.de/)<br>
+Full-Stack Developer 🧑‍💻 at [CarlundCarla.de](https://carlundcarla.de/)<br>
 
 💼 4+ Years Experience in Full-stack Development.<br>
 🏛️ Pursuing Master's Degree in _Distributed System Engineering_ at [Technische Universität Dresden](https://tu-dresden.de/).<br>
