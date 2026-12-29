@@ -1,0 +1,12 @@
+# What the homepage shows. Change a value, save, and merge it into main: a few minutes later it is there.
+# All designs with pictures: designs.md
+
+# the-fix, edited, flashlight, broken-sign, spell-check, blacked-out, replace-all
+design: the-fix
+
+# yes: from the next night on, a new design every day, starting after the one above
+# no:  the design above stays
+daily change: yes
+
+# book, page, arrow, arrow-out
+icon: book
